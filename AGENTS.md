@@ -19,5 +19,5 @@ repo whose `README.md` is rendered on his GitHub profile page —
 The following technical standards (TS) govern this project. Fetch and ingest
 the relevant standards as-and-when required for the task at hand.
 
-- [**TS-26: Technical Writing Style Guide**](https://kieranpotts.com/standards/026)
-- [**TS-27: Markdown**](https://kieranpotts.com/standards/027)
+- [**TS-26: Technical Writing Style Guide**](https://kieranpotts.com/standards/026/AGENTS.md)
+- [**TS-27: Markdown**](https://kieranpotts.com/standards/027/AGENTS.md)
