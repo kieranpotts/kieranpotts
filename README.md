@@ -54,7 +54,8 @@ shell, Git, and editor configuration.
 | 🚀 | [template](https://github.com/kieranpotts/template)                 | A template for new code repositories.                                |
 | 🚀 | [workspace](https://github.com/kieranpotts/workspace)               | Install scripts and workspace config for my personal projects.       |
 
-(†) This is a private repository, because using self-hosted runners in public repositories carries security risks.
+(†) This is a private repository, because using self-hosted runners in public
+repositories carries security risks.
 
 ### Other devtools
 
