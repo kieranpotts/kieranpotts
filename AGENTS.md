@@ -8,6 +8,11 @@ repo whose `README.md` is rendered on his GitHub profile page —
 
 - [**README.md**](./README.md) — The only source file in this repository.
 
+## Tools
+
+- **`make format`** — Format the Markdown files, in place. To format only some
+  files, run `./run/format <file>...` directly.
+
 ## Rules
 
 - When adding, renaming, or changing the status of a public repository in this
